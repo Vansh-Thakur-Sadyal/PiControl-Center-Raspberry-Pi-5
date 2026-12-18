@@ -1,0 +1,42 @@
+{
+  "mode": "auto",
+  "auto_on": 55,
+  "auto_off": 45,
+  "manual_pwm": 150,
+  "winter_time": 450,
+  "summer_time": 900,
+  "boost": {
+    "active": false,
+    "kind": null,
+    "started": 0,
+    "duration": 0
+  },
+  "fan_curve": [
+    {
+      "temp": 40,
+      "pwm": 0
+    },
+    {
+      "temp": 50,
+      "pwm": 80
+    },
+    {
+      "temp": 60,
+      "pwm": 140
+    },
+    {
+      "temp": 70,
+      "pwm": 200
+    },
+    {
+      "temp": 80,
+      "pwm": 255
+    }
+  ],
+  "overclock_profile": "stock",
+  "emergency_temp": 80,
+  "appearance": "System theme",
+  "history_range": "1 hour",
+  "cpu_bench_seconds": 60,
+  "gpu_bench_seconds": 60
+}
